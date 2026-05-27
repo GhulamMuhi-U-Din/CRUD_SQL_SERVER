@@ -1,0 +1,7 @@
+ngrok link
+https://fanning-landlady-ultimate.ngrok-free.dev
+
+
+python
+
+pip install flask pyodbc flask-cors
